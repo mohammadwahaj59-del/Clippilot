@@ -1,0 +1,2 @@
+# Clippilot
+Clipping
